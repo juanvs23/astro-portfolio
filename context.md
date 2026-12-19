@@ -347,3 +347,4 @@ N8N_AUTH_PASS=<your-auth-pass>
 - Exploración completada: 4 placeholders, hero sin identidad visual, solo AOS fade-up
 - Propuesta completada: 3 entregables (imágenes, Motion One, hero ASCII redesign)
 - Próximo: specs → design → tasks → apply
+- Privacy Policy bilingüe añadida en `/es/privacy/` y `/en/privacy/` (footer + sitemap vía `SITEMAP_PAGES`): Resend, leads n8n/WhatsApp, GTM/Analytics; sin AdSense/YouTube a la fecha

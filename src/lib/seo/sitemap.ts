@@ -17,6 +17,7 @@ export const SITEMAP_PAGES = [
   '/services',
   '/automation',
   '/contact',
+  '/privacy',
 ] as const;
 
 export interface SitemapAlternate {

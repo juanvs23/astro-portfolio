@@ -152,7 +152,8 @@
       "projects": "Proyectos y Casos de Estudio | Juan Carlos Avila",
       "contact": "Contacto | Juan Carlos Avila — Hablemos de su Proyecto",
       "services": "Servicios de Desarrollo Web con Precios | Juan Carlos Avila",
-      "automation": "Automatización con IA: Chatbots, Agentes y RAG | Juan Carlos Avila"
+      "automation": "Automatización con IA: Chatbots, Agentes y RAG | Juan Carlos Avila",
+      "privacy": "Política de Privacidad | Juan Carlos Avila"
     },
     "descriptions": {
       "about": "Conozca a Juan Carlos Avila: 8+ años de experiencia en desarrollo web y automatización con IA. Su socio técnico para convertir su web en un canal de ventas.",
@@ -161,7 +162,8 @@
       "projects": "Casos de estudio y ejemplos de proyectos: plataformas web, chatbots con IA, sistemas RAG y e-commerce entregados en producción.",
       "contact": "Contacte a Juan Carlos Avila para desarrollo web, automatización con IA, chatbots o consultoría técnica. Reciba una propuesta sin compromiso en menos de 24 horas.",
       "services": "Planes de desarrollo web con precios claros: landing pages, sitios WordPress, e-commerce, chatbots con IA y agentes autónomos. Cotice su proyecto sin compromiso.",
-      "automation": "Chatbots inteligentes, sistemas RAG y agentes autónomos que automatizan procesos de su negocio. Pruebe la demo interactiva sin costo."
+      "automation": "Chatbots inteligentes, sistemas RAG y agentes autónomos que automatizan procesos de su negocio. Pruebe la demo interactiva sin costo.",
+      "privacy": "Política de privacidad de Juan Carlos Avila: datos de contacto y de leads, uso de Google Tag Manager y Analytics, cookies, derechos del usuario y contacto."
     },
     "h1": {
       "about": "Su Socio Técnico en Desarrollo Web y Automatización con IA",
@@ -170,7 +172,8 @@
       "projects": "Proyectos y Casos de Estudio",
       "contact": "Hablemos de su Proyecto — Contácteme",
       "services": "Servicios de Desarrollo Web con Precios Claros",
-      "automation": "Automatización con IA: Chatbots, Agentes y RAG"
+      "automation": "Automatización con IA: Chatbots, Agentes y RAG",
+      "privacy": "Política de Privacidad"
     },
     "ogImageAlt": "Imagen de portada de Juan Carlos Avila — Desarrollo Web y Automatización con IA"
   },
@@ -810,5 +813,139 @@
   },
   "theme": {
     "toggle": "Cambiar modo oscuro"
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "updated": "Última actualización: 18 de diciembre de 2026",
+    "intro": "Esta Política de Privacidad explica qué información se recopila al visitar coltmandev.dev, cómo se utiliza y qué derechos tiene sobre sus datos. El sitio presenta los servicios de desarrollo web y automatización con IA de Juan Carlos Ávila. Al utilizar este sitio, acepta las prácticas descritas en esta política.",
+    "sections": [
+      {
+        "title": "1. Responsable del tratamiento",
+        "paragraphs": [
+          "Juan Carlos Ávila es el responsable del tratamiento de los datos recopilados a través de este sitio. Puede contactarlo en cualquier momento en la dirección indicada en la sección de contacto de esta página."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "2. Información que recopilamos",
+        "paragraphs": [
+          "Se recopila únicamente la información necesaria para operar este sitio, atender consultas y gestionar solicitudes de contacto y auditoría."
+        ],
+        "bullets": [
+          "Datos del formulario de contacto: nombre, teléfono (opcional), correo electrónico, asunto y mensaje enviado voluntariamente.",
+          "Datos de los formularios de contacto y auditoría gratuita: nombre y correo electrónico. Al completar estos formularios, la información también puede enviarse a un sistema de automatización propio (n8n) para gestionar la solicitud, y a WhatsApp cuando se elige continuar la conversación por ese canal.",
+          "Datos de proyectos comerciales: al solicitar un sitio web o un servicio de automatización, puede compartir información sobre su proyecto, su empresa y sus datos de contacto para preparar una cotización y prestar el servicio contratado.",
+          "Preferencia de tema: la elección de modo claro u oscuro se guarda en el almacenamiento local del navegador. No se envía a ningún servidor.",
+          "Datos técnicos de registro: el proveedor de alojamiento puede registrar automáticamente la dirección IP, el tipo de navegador y dispositivo, las páginas visitadas y la fecha y hora de acceso, con fines de seguridad y funcionamiento del sitio."
+        ]
+      },
+      {
+        "title": "3. Finalidades del tratamiento",
+        "paragraphs": [],
+        "bullets": [
+          "Responder consultas y mensajes enviados desde los formularios de contacto.",
+          "Gestionar las solicitudes de auditoría gratuita y de contacto recibidas a través del sitio.",
+          "Cotizar y prestar los servicios de desarrollo web y automatización con IA solicitados.",
+          "Operar, mantener y proteger este sitio, incluidos el diagnóstico de errores y la prevención de abusos.",
+          "Cumplir obligaciones legales aplicables."
+        ]
+      },
+      {
+        "title": "4. Google Tag Manager, Google Analytics y publicidad",
+        "paragraphs": [
+          "Este sitio está integrado con Google Tag Manager (GTM), la herramienta de Google para gestionar etiquetas de medición. Cuando GTM está activo en un entorno, puede cargar etiquetas como Google Analytics, que recopilan información sobre las visitas y los eventos de interacción del sitio (por ejemplo, envíos de formularios y clics) mediante cookies u otros identificadores.",
+          "En el momento de la última actualización de esta política, el sitio no muestra publicidad de terceros (Google AdSense) ni incorpora videos de YouTube. Si en el futuro se activan esos servicios, esta política se actualizará antes de su puesta en marcha."
+        ],
+        "bullets": [
+          "Medir la audiencia y el rendimiento del sitio y de sus secciones.",
+          "Analizar eventos de interacción para mejorar el contenido y los formularios del sitio.",
+          "Si se incorporan videos de YouTube en el futuro, estos se incorporarán con el modo de privacidad mejorada de YouTube cuando sea posible."
+        ]
+      },
+      {
+        "title": "5. Cookies y almacenamiento local",
+        "paragraphs": [
+          "Este sitio utiliza el almacenamiento local del navegador para recordar la preferencia de tema. Cuando Google Tag Manager carga Google Analytics u otras etiquetas de Google, esos servicios pueden establecer sus propias cookies, según lo descrito en la sección anterior."
+        ],
+        "bullets": [
+          "Las cookies y el almacenamiento local pueden borrarse desde la configuración del navegador en cualquier momento.",
+          "Las cookies de terceros pueden bloquearse o limitarse desde la configuración del navegador; esto puede afectar a funciones como la medición de visitas.",
+          "La publicidad personalizada también puede gestionarse desde los enlaces oficiales de Google indicados al final de esta página."
+        ]
+      },
+      {
+        "title": "6. Destinatarios de la información",
+        "paragraphs": [
+          "No se venden datos personales. La información puede compartirse únicamente con los proveedores necesarios para prestar el servicio:"
+        ],
+        "bullets": [
+          "Vercel: alojamiento del sitio y registros técnicos de seguridad.",
+          "Resend: envío de los mensajes de los formularios de contacto al correo de contacto.",
+          "Google: cuando GTM carga Google Analytics u otras etiquetas de Google en el sitio.",
+          "Sistema de automatización propio (n8n): recepción y gestión de las solicitudes enviadas desde los formularios de contacto y auditoría, cuando está configurado.",
+          "WhatsApp (Meta): únicamente cuando el usuario elige continuar la conversación por WhatsApp desde los formularios del sitio.",
+          "Autoridades competentes, cuando una obligación legal lo exija."
+        ]
+      },
+      {
+        "title": "7. Conservación de los datos",
+        "paragraphs": [
+          "Las consultas y solicitudes recibidas se conservan durante el tiempo necesario para responderlas y dar seguimiento a la relación comercial. Los datos de los proyectos contratados se conservan durante la prestación del servicio y los plazos legales aplicables. Los registros técnicos se conservan según los periodos definidos por el proveedor de alojamiento."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "8. Sus derechos",
+        "paragraphs": [
+          "Según el país de residencia, pueden ejercerse los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de los datos personales, así como retirar el consentimiento en cualquier momento. Para ejercerlos, escriba al correo de contacto indicado al final de esta página; podrá verificarse la identidad antes de atender la solicitud."
+        ],
+        "bullets": [
+          "También pueden gestionarse los datos asociados a la cuenta de Google desde las herramientas oficiales de Google enlazadas al final de esta página."
+        ]
+      },
+      {
+        "title": "9. Menores de edad",
+        "paragraphs": [
+          "Este sitio está dirigido a clientes adultos y empresas. No se recopilan conscientemente datos personales de menores de 13 años (o de la edad mínima exigida por la legislación local aplicable). Si cree que un menor ha proporcionado datos personales, contáctenos y se eliminarán."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "10. Seguridad",
+        "paragraphs": [
+          "El sitio se sirve mediante conexiones cifradas (HTTPS) y el acceso a los mensajes y solicitudes de contacto está limitado al responsable del sitio. Ningún sistema es completamente seguro, pero se aplican medidas razonables para proteger la información frente a accesos no autorizados, pérdida o alteración."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "11. Cambios en esta política",
+        "paragraphs": [
+          "Esta política puede actualizarse cuando cambien los servicios utilizados en el sitio. La fecha de la última actualización se muestra al inicio de esta página y cualquier cambio importante se publicará en esta misma dirección antes de entrar en vigor."
+        ],
+        "bullets": []
+      }
+    ],
+    "googleLinksTitle": "Controle su privacidad en Google",
+    "googleLinks": [
+      {
+        "label": "Cómo utilizan los datos los sitios y las aplicaciones asociados a Google",
+        "url": "https://policies.google.com/technologies/partner-sites"
+      },
+      {
+        "label": "Configuración de anuncios de Google",
+        "url": "https://adssettings.google.com"
+      },
+      {
+        "label": "Tu actividad en los productos de Google",
+        "url": "https://myactivity.google.com"
+      },
+      {
+        "label": "Política de Privacidad de Google",
+        "url": "https://policies.google.com/privacy"
+      }
+    ],
+    "contactTitle": "Contacto de privacidad",
+    "contactText": "Para ejercer sus derechos, resolver dudas sobre esta política o solicitar la eliminación de sus datos, escriba a Juan Carlos Ávila.",
+    "email": "contact@coltmandev.dev"
   }
 }

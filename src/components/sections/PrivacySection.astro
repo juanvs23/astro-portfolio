@@ -1,0 +1,95 @@
+---
+import { getTranslations, type Locale } from '@/i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+interface PrivacySection {
+  title: string;
+  paragraphs: string[];
+  bullets: string[];
+}
+
+interface GoogleLink {
+  label: string;
+  url: string;
+}
+
+interface PrivacyContent {
+  title: string;
+  updated: string;
+  intro: string;
+  sections: PrivacySection[];
+  googleLinksTitle: string;
+  googleLinks: GoogleLink[];
+  contactTitle: string;
+  contactText: string;
+  email: string;
+}
+
+const { locale } = Astro.props;
+const t = await getTranslations(locale);
+const privacy = t.object('privacy') as unknown as PrivacyContent;
+---
+
+<section class="py-[48px]">
+  <div class="max-w-[860px] mx-auto px-lg">
+    <article>
+      <h1 class="text-3xl md:text-4xl font-bold text-ink mb-sm">{privacy.title}</h1>
+      <p class="text-sm text-mute mb-xl">{privacy.updated}</p>
+      <p class="text-base leading-relaxed text-body mb-xl">{privacy.intro}</p>
+
+      {
+        privacy.sections.map((section) => (
+          <section class="mb-xl">
+            <h2 class="text-xl font-bold text-ink mb-sm">{section.title}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p class="text-base leading-relaxed text-body mb-sm">{paragraph}</p>
+            ))}
+            {section.bullets.length > 0 && (
+              <ul class="list-disc pl-6 space-y-xs text-base leading-relaxed text-body">
+                {section.bullets.map((bullet) => (
+                  <li>{bullet}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))
+      }
+
+      <section class="mb-xl">
+        <h2 class="text-xl font-bold text-ink mb-sm">{privacy.googleLinksTitle}</h2>
+        <ul class="list-disc pl-6 space-y-xs text-base leading-relaxed text-body">
+          {
+            privacy.googleLinks.map((link) => (
+              <li>
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-ink transition-colors"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-ink mb-sm">{privacy.contactTitle}</h2>
+        <p class="text-base leading-relaxed text-body mb-sm">{privacy.contactText}</p>
+        <p class="text-base text-body">
+          <a
+            href={`mailto:${privacy.email}`}
+            class="underline hover:text-ink transition-colors font-bold"
+          >
+            {privacy.email}
+          </a>
+        </p>
+      </section>
+    </article>
+  </div>
+</section>

@@ -18,18 +18,18 @@ import { GET } from '../../pages/sitemap.xml';
 const BASE_URL = new URL('https://coltmandev.dev');
 const TODAY = '2026-08-15';
 
-const EXPECTED_PAGES = ['', '/about', '/skills', '/experience', '/projects', '/services', '/automation', '/contact'];
+const EXPECTED_PAGES = ['', '/about', '/skills', '/experience', '/projects', '/services', '/automation', '/contact', '/privacy'];
 
 describe('SITEMAP_PAGES', () => {
-  it('covers the 8 routes including /services and /automation', () => {
+  it('covers the 9 routes including /services, /automation and /privacy', () => {
     expect(SITEMAP_PAGES).toEqual(EXPECTED_PAGES);
   });
 });
 
 describe('buildSitemapEntries', () => {
-  it('emits 16 entries (8 pages × 2 locales), each with lastmod set to today', () => {
+  it('emits 18 entries (9 pages × 2 locales), each with lastmod set to today', () => {
     const entries = buildSitemapEntries(BASE_URL, TODAY);
-    expect(entries).toHaveLength(16);
+    expect(entries).toHaveLength(18);
     expect(entries.every((entry) => entry.lastmod === TODAY)).toBe(true);
   });
 
@@ -114,17 +114,17 @@ describe('renderSitemapXml', () => {
   });
 
   it('keeps one url block with loc, lastmod, changefreq and priority per entry', () => {
-    expect((xml.match(/<url>/g) ?? []).length).toBe(16);
-    expect((xml.match(/<loc>/g) ?? []).length).toBe(16);
-    expect((xml.match(/<lastmod>/g) ?? []).length).toBe(16);
-    expect((xml.match(/<changefreq>/g) ?? []).length).toBe(16);
-    expect((xml.match(/<priority>/g) ?? []).length).toBe(16);
+    expect((xml.match(/<url>/g) ?? []).length).toBe(18);
+    expect((xml.match(/<loc>/g) ?? []).length).toBe(18);
+    expect((xml.match(/<lastmod>/g) ?? []).length).toBe(18);
+    expect((xml.match(/<changefreq>/g) ?? []).length).toBe(18);
+    expect((xml.match(/<priority>/g) ?? []).length).toBe(18);
   });
 
-  it('emits two xhtml:link alternates per url block (32 total)', () => {
-    expect((xml.match(/<xhtml:link/g) ?? []).length).toBe(32);
-    expect((xml.match(/hreflang="es"/g) ?? []).length).toBe(16);
-    expect((xml.match(/hreflang="en"/g) ?? []).length).toBe(16);
+  it('emits two xhtml:link alternates per url block (36 total)', () => {
+    expect((xml.match(/<xhtml:link/g) ?? []).length).toBe(36);
+    expect((xml.match(/hreflang="es"/g) ?? []).length).toBe(18);
+    expect((xml.match(/hreflang="en"/g) ?? []).length).toBe(18);
   });
 
   it('places alternates inside the automation url block, after priority', () => {
@@ -143,7 +143,7 @@ describe('renderSitemapXml', () => {
 
   it('keeps every loc and alternate href absolute under the configured site', () => {
     const locs = xml.match(/<loc>(.*?)<\/loc>/g) ?? [];
-    expect(locs).toHaveLength(16);
+    expect(locs).toHaveLength(18);
     expect(locs.every((loc) => loc.includes('https://coltmandev.dev/'))).toBe(true);
   });
 });
@@ -151,11 +151,11 @@ describe('renderSitemapXml', () => {
 describe('sitemap endpoint (src/pages/sitemap.xml.ts)', () => {
   type EndpointArgs = Parameters<typeof GET>[0];
 
-  it('serves XML with 16 url blocks, xhtml namespace and alternates when site is configured', async () => {
+  it('serves XML with 18 url blocks, xhtml namespace and alternates when site is configured', async () => {
     const response = await GET({ site: new URL('https://coltmandev.dev') } as unknown as EndpointArgs);
     expect(response.headers.get('Content-Type')).toBe('application/xml');
     const body = await response.text();
-    expect((body.match(/<url>/g) ?? []).length).toBe(16);
+    expect((body.match(/<url>/g) ?? []).length).toBe(18);
     expect(body).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');
     expect(body).toContain('hreflang="en" href="https://coltmandev.dev/en/automation"');
     expect(body).toContain('hreflang="es" href="https://coltmandev.dev/es/automation"');
@@ -165,7 +165,7 @@ describe('sitemap endpoint (src/pages/sitemap.xml.ts)', () => {
     const response = await GET({ site: undefined } as unknown as EndpointArgs);
     const body = await response.text();
     const locs = body.match(/<loc>(.*?)<\/loc>/g) ?? [];
-    expect(locs).toHaveLength(16);
+    expect(locs).toHaveLength(18);
     expect(locs.every((loc) => loc.includes('https://coltmandev.dev/'))).toBe(true);
   });
 });

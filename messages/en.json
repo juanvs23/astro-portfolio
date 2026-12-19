@@ -152,7 +152,8 @@
       "projects": "Projects and Case Studies | Juan Carlos Avila",
       "contact": "Contact | Juan Carlos Avila — Let's Talk About Your Project",
       "services": "Web Development Services with Pricing | Juan Carlos Avila",
-      "automation": "AI Automation: Chatbots, Agents and RAG | Juan Carlos Avila"
+      "automation": "AI Automation: Chatbots, Agents and RAG | Juan Carlos Avila",
+      "privacy": "Privacy Policy | Juan Carlos Avila"
     },
     "descriptions": {
       "about": "Meet Juan Carlos Avila: 8+ years of experience in web development and AI automation. Your technical partner to turn your website into a sales channel.",
@@ -161,7 +162,8 @@
       "projects": "Case studies and project examples: web platforms, AI chatbots, RAG systems and e-commerce shipped to production.",
       "contact": "Contact Juan Carlos Avila for web development, AI automation, chatbots or technical consulting. Get a no-obligation proposal within 24 hours.",
       "services": "Web development services with clear pricing: landing pages, WordPress sites, e-commerce, AI chatbots and autonomous agents. Get a no-obligation quote for your project.",
-      "automation": "Smart chatbots, RAG systems and autonomous agents that automate your business processes. Try the interactive demo at no cost."
+      "automation": "Smart chatbots, RAG systems and autonomous agents that automate your business processes. Try the interactive demo at no cost.",
+      "privacy": "Privacy policy of Juan Carlos Avila: contact and lead data, use of Google Tag Manager and Analytics, cookies, user rights and contact details."
     },
     "h1": {
       "about": "Your Technical Partner in Web Development and AI Automation",
@@ -170,7 +172,8 @@
       "projects": "Case Studies and Delivered Projects",
       "contact": "Let's Talk About Your Project — Get in Touch",
       "services": "Web Development Services with Clear Pricing",
-      "automation": "AI Automation: Chatbots, Agents and RAG"
+      "automation": "AI Automation: Chatbots, Agents and RAG",
+      "privacy": "Privacy Policy"
     },
     "ogImageAlt": "Cover image of Juan Carlos Avila — Web Development and AI Automation"
   },
@@ -812,5 +815,139 @@
   },
   "theme": {
     "toggle": "Toggle dark mode"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 18, 2026",
+    "intro": "This Privacy Policy explains what information is collected when you visit coltmandev.dev, how it is used, and what rights you have over your data. The site presents the web development and AI automation services of Juan Carlos Ávila. By using this site, you agree to the practices described in this policy.",
+    "sections": [
+      {
+        "title": "1. Data controller",
+        "paragraphs": [
+          "Juan Carlos Ávila is the controller of the data collected through this site. You can contact him at any time at the address given in the contact section of this page."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "2. Information we collect",
+        "paragraphs": [
+          "We only collect the information needed to operate this site, answer inquiries, and handle contact and audit requests."
+        ],
+        "bullets": [
+          "Contact form data: name, phone number (optional), email address, subject, and message voluntarily submitted.",
+          "Contact and free-audit form data: name and email address. When these forms are submitted, the information may also be sent to our own automation system (n8n) to handle the request, and to WhatsApp when you choose to continue the conversation through that channel.",
+          "Commercial project data: when you request a website or an automation service, you may share information about your project, your business, and your contact details so we can prepare a quote and provide the requested service.",
+          "Theme preference: your light or dark mode choice is stored in your browser's local storage. It is never sent to a server.",
+          "Technical log data: the hosting provider may automatically log your IP address, browser and device type, pages visited, and date and time of access, for security and site operation purposes."
+        ]
+      },
+      {
+        "title": "3. Purposes of processing",
+        "paragraphs": [],
+        "bullets": [
+          "Answer inquiries and messages submitted through the contact forms.",
+          "Handle free-audit and contact requests received through the site.",
+          "Quote and provide the requested web development and AI automation services.",
+          "Operate, maintain, and protect this site, including error diagnosis and abuse prevention.",
+          "Comply with applicable legal obligations."
+        ]
+      },
+      {
+        "title": "4. Google Tag Manager, Google Analytics, and advertising",
+        "paragraphs": [
+          "This site is integrated with Google Tag Manager (GTM), Google's tool for managing measurement tags. When GTM is active in an environment, it may load tags such as Google Analytics, which collect information about visits and site interaction events (for example, form submissions and clicks) through cookies or other identifiers.",
+          "As of the last update of this policy, the site does not serve third-party advertising (Google AdSense) and does not embed YouTube videos. If those services are enabled in the future, this policy will be updated before they go live."
+        ],
+        "bullets": [
+          "Measure the audience and performance of the site and its sections.",
+          "Analyze interaction events to improve the site's content and forms.",
+          "If YouTube videos are embedded in the future, they will use YouTube's privacy-enhanced mode whenever possible."
+        ]
+      },
+      {
+        "title": "5. Cookies and local storage",
+        "paragraphs": [
+          "This site uses your browser's local storage to remember your theme preference. When Google Tag Manager loads Google Analytics or other Google tags, those services may set their own cookies, as described in the section above."
+        ],
+        "bullets": [
+          "Cookies and local storage can be deleted from your browser settings at any time.",
+          "Third-party cookies can be blocked or restricted in your browser settings; this may affect features such as visit measurement.",
+          "Personalized advertising can also be managed through the official Google links at the end of this page."
+        ]
+      },
+      {
+        "title": "6. Recipients of information",
+        "paragraphs": [
+          "We do not sell personal data. Information is only shared with the providers needed to deliver the service:"
+        ],
+        "bullets": [
+          "Vercel: site hosting and technical security logs.",
+          "Resend: delivery of contact form messages to the contact email address.",
+          "Google: when GTM loads Google Analytics or other Google tags on the site.",
+          "Our own automation system (n8n): receipt and handling of requests submitted through the contact and audit forms, when configured.",
+          "WhatsApp (Meta): only when you choose to continue the conversation over WhatsApp from the site forms.",
+          "Competent authorities, when a legal obligation requires it."
+        ]
+      },
+      {
+        "title": "7. Data retention",
+        "paragraphs": [
+          "Inquiries and requests received are kept for as long as needed to answer them and follow up on the business relationship. Data from commissioned projects is kept for the duration of the service and any applicable legal periods. Technical logs are kept according to the hosting provider's defined periods."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "8. Your rights",
+        "paragraphs": [
+          "Depending on your country of residence, you may exercise rights of access, rectification, erasure, objection, restriction of processing, and data portability over your personal data, and withdraw your consent at any time. To exercise them, write to the contact email address at the end of this page; your identity may be verified before processing the request."
+        ],
+        "bullets": [
+          "You can also manage the data associated with your Google account through Google's official tools linked at the end of this page."
+        ]
+      },
+      {
+        "title": "9. Children",
+        "paragraphs": [
+          "This site is aimed at adult clients and businesses. We do not knowingly collect personal data from children under 13 (or the minimum age required by applicable local law). If you believe a child has provided us with personal data, contact us and we will delete it."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "10. Security",
+        "paragraphs": [
+          "The site is served over encrypted connections (HTTPS) and access to contact messages and requests is limited to the site owner. No system is completely secure, but reasonable measures are applied to protect information against unauthorized access, loss, or alteration."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "11. Changes to this policy",
+        "paragraphs": [
+          "This policy may be updated when the services used on the site change. The last updated date is shown at the top of this page, and any material change will be published at this same address before taking effect."
+        ],
+        "bullets": []
+      }
+    ],
+    "googleLinksTitle": "Control your privacy on Google",
+    "googleLinks": [
+      {
+        "label": "How Google uses information from sites and apps that use our services",
+        "url": "https://policies.google.com/technologies/partner-sites"
+      },
+      {
+        "label": "Google Ads Settings",
+        "url": "https://adssettings.google.com"
+      },
+      {
+        "label": "Your activity across Google products",
+        "url": "https://myactivity.google.com"
+      },
+      {
+        "label": "Google Privacy Policy",
+        "url": "https://policies.google.com/privacy"
+      }
+    ],
+    "contactTitle": "Privacy contact",
+    "contactText": "To exercise your rights, ask questions about this policy, or request deletion of your data, write to Juan Carlos Ávila.",
+    "email": "contact@coltmandev.dev"
   }
 }
