@@ -1,0 +1,68 @@
+---
+import { getTranslations, type Locale } from '@/i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+interface ContentSection {
+  title: string;
+  paragraphs: string[];
+  bullets: string[];
+}
+
+interface DataDeletionContent {
+  title: string;
+  updated: string;
+  intro: string;
+  sections: ContentSection[];
+  contactTitle: string;
+  contactText: string;
+  email: string;
+}
+
+const { locale } = Astro.props;
+const t = await getTranslations(locale);
+const content = t.object('dataDeletion') as unknown as DataDeletionContent;
+---
+
+<section class="py-[48px]">
+  <div class="max-w-[860px] mx-auto px-lg">
+    <article>
+      <h1 class="text-3xl md:text-4xl font-bold text-ink mb-sm">{content.title}</h1>
+      <p class="text-sm text-mute mb-xl">{content.updated}</p>
+      <p class="text-base leading-relaxed text-body mb-xl">{content.intro}</p>
+
+      {
+        content.sections.map((section) => (
+          <section class="mb-xl">
+            <h2 class="text-xl font-bold text-ink mb-sm">{section.title}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p class="text-base leading-relaxed text-body mb-sm">{paragraph}</p>
+            ))}
+            {section.bullets.length > 0 && (
+              <ul class="list-disc pl-6 space-y-xs text-base leading-relaxed text-body">
+                {section.bullets.map((bullet) => (
+                  <li>{bullet}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))
+      }
+
+      <section>
+        <h2 class="text-xl font-bold text-ink mb-sm">{content.contactTitle}</h2>
+        <p class="text-base leading-relaxed text-body mb-sm">{content.contactText}</p>
+        <p class="text-base text-body">
+          <a
+            href={`mailto:${content.email}`}
+            class="underline hover:text-ink transition-colors font-bold"
+          >
+            {content.email}
+          </a>
+        </p>
+      </section>
+    </article>
+  </div>
+</section>

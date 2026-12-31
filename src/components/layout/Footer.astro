@@ -46,12 +46,20 @@ const currentYear = new Date().getFullYear();
         {t("footer.develop")}Juan Carlos Ávila
       </span>
 
-      <a
-        href={`/${locale}/privacy/`}
-        class="text-caption-md text-body no-underline hover:text-ink transition-colors"
-      >
-        {t("footer.privacy")}
-      </a>
+      <div class="flex items-center gap-lg">
+        <a
+          href={`/${locale}/privacy/`}
+          class="text-caption-md text-body no-underline hover:text-ink transition-colors"
+        >
+          {t("footer.privacy")}
+        </a>
+        <a
+          href={`/${locale}/data-deletion/`}
+          class="text-caption-md text-body no-underline hover:text-ink transition-colors"
+        >
+          {t("footer.dataDeletion")}
+        </a>
+      </div>
 
       <div class="flex items-center gap-lg">
         <span class="text-caption-md text-mute">
