@@ -110,6 +110,7 @@
     "copy": "Copyright © ",
     "brand": "Brand",
     "privacy": "Privacy",
+    "dataDeletion": "Data Deletion",
     "terms": "Terms",
     "language": "English",
     "contact": {
@@ -153,7 +154,8 @@
       "contact": "Contact | Juan Carlos Avila — Let's Talk About Your Project",
       "services": "Web Development Services with Pricing | Juan Carlos Avila",
       "automation": "AI Automation: Chatbots, Agents and RAG | Juan Carlos Avila",
-      "privacy": "Privacy Policy | Juan Carlos Avila"
+      "privacy": "Privacy Policy | Juan Carlos Avila",
+      "dataDeletion": "Data Deletion | Juan Carlos Avila"
     },
     "descriptions": {
       "about": "Meet Juan Carlos Avila: 8+ years of experience in web development and AI automation. Your technical partner to turn your website into a sales channel.",
@@ -163,7 +165,8 @@
       "contact": "Contact Juan Carlos Avila for web development, AI automation, chatbots or technical consulting. Get a no-obligation proposal within 24 hours.",
       "services": "Web development services with clear pricing: landing pages, WordPress sites, e-commerce, AI chatbots and autonomous agents. Get a no-obligation quote for your project.",
       "automation": "Smart chatbots, RAG systems and autonomous agents that automate your business processes. Try the interactive demo at no cost.",
-      "privacy": "Privacy policy of Juan Carlos Avila: contact and lead data, use of Google Tag Manager and Analytics, cookies, user rights and contact details."
+      "privacy": "Privacy policy of Juan Carlos Avila: contact and lead data, use of Google Tag Manager and Analytics, cookies, user rights and contact details.",
+      "dataDeletion": "Instructions to request deletion of personal data and revoke access for applications connected with coltmandev.dev and Meta."
     },
     "h1": {
       "about": "Your Technical Partner in Web Development and AI Automation",
@@ -173,7 +176,8 @@
       "contact": "Let's Talk About Your Project — Get in Touch",
       "services": "Web Development Services with Clear Pricing",
       "automation": "AI Automation: Chatbots, Agents and RAG",
-      "privacy": "Privacy Policy"
+      "privacy": "Privacy Policy",
+      "dataDeletion": "Data Deletion"
     },
     "ogImageAlt": "Cover image of Juan Carlos Avila — Web Development and AI Automation"
   },
@@ -886,6 +890,7 @@
           "Google: when GTM loads Google Analytics or other Google tags on the site.",
           "Our own automation system (n8n): receipt and handling of requests submitted through the contact and audit forms, when configured.",
           "WhatsApp (Meta): only when you choose to continue the conversation over WhatsApp from the site forms.",
+          "Meta Graph API (channel_studio): internal tool used exclusively by the site owner to publish and manage content on their own official pages and profiles; it does not collect or sell data from external visitors.",
           "Competent authorities, when a legal obligation requires it."
         ]
       },
@@ -948,6 +953,45 @@
     ],
     "contactTitle": "Privacy contact",
     "contactText": "To exercise your rights, ask questions about this policy, or request deletion of your data, write to Juan Carlos Ávila.",
+    "email": "contact@coltmandev.dev"
+  },
+  "dataDeletion": {
+    "title": "Data Deletion",
+    "updated": "Last updated: December 31, 2026",
+    "intro": "This page explains how to request deletion of any personal data associated with coltmandev.dev or revoke access for integrations operated by Juan Carlos Ávila (including the internal channel_studio app connected via Meta Graph API).",
+    "sections": [
+      {
+        "title": "1. What data is stored",
+        "paragraphs": [
+          "coltmandev.dev only stores information voluntarily submitted through contact or free-audit forms. The internal channel_studio app does not collect, store, or sell personal data from third parties or visitors of Facebook or Instagram pages."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "2. Revoke access from Facebook / Meta",
+        "paragraphs": [
+          "If you granted permissions to the channel_studio app from your Meta account, you can revoke them at any time:"
+        ],
+        "bullets": [
+          "Sign in to Facebook and open Settings & privacy → Settings.",
+          "Go to Security and login → Apps and websites (or Business Integrations).",
+          "Find channel_studio and click Remove."
+        ]
+      },
+      {
+        "title": "3. Request manual data deletion",
+        "paragraphs": [
+          "To delete messages submitted through forms, contact records, or confirm we hold no information linked to your email or account:"
+        ],
+        "bullets": [
+          "Send an email to contact@coltmandev.dev with the subject: Data deletion request.",
+          "Include the email address or platform handle linked to your request.",
+          "We will confirm and complete the deletion within 7 business days."
+        ]
+      }
+    ],
+    "contactTitle": "Contact",
+    "contactText": "If you have questions about the data deletion process, write directly to Juan Carlos Ávila.",
     "email": "contact@coltmandev.dev"
   }
 }

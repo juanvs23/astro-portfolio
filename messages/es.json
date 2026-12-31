@@ -110,6 +110,7 @@
     "copy": "Copyright © ",
     "brand": "Marca",
     "privacy": "Privacidad",
+    "dataDeletion": "Eliminación de datos",
     "terms": "Términos",
     "language": "Español",
     "contact": {
@@ -153,7 +154,8 @@
       "contact": "Contacto | Juan Carlos Avila — Hablemos de su Proyecto",
       "services": "Servicios de Desarrollo Web con Precios | Juan Carlos Avila",
       "automation": "Automatización con IA: Chatbots, Agentes y RAG | Juan Carlos Avila",
-      "privacy": "Política de Privacidad | Juan Carlos Avila"
+      "privacy": "Política de Privacidad | Juan Carlos Avila",
+      "dataDeletion": "Eliminación de Datos | Juan Carlos Avila"
     },
     "descriptions": {
       "about": "Conozca a Juan Carlos Avila: 8+ años de experiencia en desarrollo web y automatización con IA. Su socio técnico para convertir su web en un canal de ventas.",
@@ -163,7 +165,8 @@
       "contact": "Contacte a Juan Carlos Avila para desarrollo web, automatización con IA, chatbots o consultoría técnica. Reciba una propuesta sin compromiso en menos de 24 horas.",
       "services": "Planes de desarrollo web con precios claros: landing pages, sitios WordPress, e-commerce, chatbots con IA y agentes autónomos. Cotice su proyecto sin compromiso.",
       "automation": "Chatbots inteligentes, sistemas RAG y agentes autónomos que automatizan procesos de su negocio. Pruebe la demo interactiva sin costo.",
-      "privacy": "Política de privacidad de Juan Carlos Avila: datos de contacto y de leads, uso de Google Tag Manager y Analytics, cookies, derechos del usuario y contacto."
+      "privacy": "Política de privacidad de Juan Carlos Avila: datos de contacto y de leads, uso de Google Tag Manager y Analytics, cookies, derechos del usuario y contacto.",
+      "dataDeletion": "Instrucciones para solicitar la eliminación de datos personales y revocar accesos de aplicaciones conectadas con coltmandev.dev y Meta."
     },
     "h1": {
       "about": "Su Socio Técnico en Desarrollo Web y Automatización con IA",
@@ -173,7 +176,8 @@
       "contact": "Hablemos de su Proyecto — Contácteme",
       "services": "Servicios de Desarrollo Web con Precios Claros",
       "automation": "Automatización con IA: Chatbots, Agentes y RAG",
-      "privacy": "Política de Privacidad"
+      "privacy": "Política de Privacidad",
+      "dataDeletion": "Eliminación de Datos"
     },
     "ogImageAlt": "Imagen de portada de Juan Carlos Avila — Desarrollo Web y Automatización con IA"
   },
@@ -884,6 +888,7 @@
           "Google: cuando GTM carga Google Analytics u otras etiquetas de Google en el sitio.",
           "Sistema de automatización propio (n8n): recepción y gestión de las solicitudes enviadas desde los formularios de contacto y auditoría, cuando está configurado.",
           "WhatsApp (Meta): únicamente cuando el usuario elige continuar la conversación por WhatsApp desde los formularios del sitio.",
+          "Meta Graph API (channel_studio): herramienta interna utilizada exclusivamente por el titular para publicar y gestionar contenido en sus propias páginas y perfiles oficiales; no recopila ni vende datos de visitantes externos.",
           "Autoridades competentes, cuando una obligación legal lo exija."
         ]
       },
@@ -946,6 +951,45 @@
     ],
     "contactTitle": "Contacto de privacidad",
     "contactText": "Para ejercer sus derechos, resolver dudas sobre esta política o solicitar la eliminación de sus datos, escriba a Juan Carlos Ávila.",
+    "email": "contact@coltmandev.dev"
+  },
+  "dataDeletion": {
+    "title": "Eliminación de Datos",
+    "updated": "Última actualización: 31 de diciembre de 2026",
+    "intro": "Esta página explica cómo solicitar la eliminación de cualquier dato personal asociado a coltmandev.dev o revocar el acceso de las integraciones operadas por Juan Carlos Ávila (incluida la aplicación interna channel_studio conectada mediante Meta Graph API).",
+    "sections": [
+      {
+        "title": "1. Qué datos se almacenan",
+        "paragraphs": [
+          "coltmandev.dev únicamente almacena la información enviada voluntariamente mediante los formularios de contacto o auditoría gratuita. La aplicación interna channel_studio no recopila, almacena ni vende datos personales de terceros ni de visitantes de páginas de Facebook o Instagram."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "2. Revocar el acceso desde Facebook / Meta",
+        "paragraphs": [
+          "Si otorgaste permisos a la aplicación channel_studio desde tu cuenta de Meta, puedes revocarlos en cualquier momento:"
+        ],
+        "bullets": [
+          "Inicia sesión en Facebook y abre Configuración y privacidad → Configuración.",
+          "Entra en Seguridad e inicio de sesión → Apps y sitios web (o Integraciones comerciales).",
+          "Busca channel_studio y pulsa Eliminar."
+        ]
+      },
+      {
+        "title": "3. Solicitar eliminación manual de datos",
+        "paragraphs": [
+          "Para eliminar mensajes enviados por formularios, registros de contacto o confirmar que no conservamos información asociada a tu correo o cuenta:"
+        ],
+        "bullets": [
+          "Envía un correo a contact@coltmandev.dev con el asunto: Solicitud de eliminación de datos.",
+          "Indica el correo electrónico o usuario de plataforma relacionado con tu solicitud.",
+          "Confirmaremos y completaremos la eliminación en un plazo máximo de 7 días hábiles."
+        ]
+      }
+    ],
+    "contactTitle": "Contacto",
+    "contactText": "Si tienes dudas sobre el proceso de eliminación de datos, escribe directamente a Juan Carlos Ávila.",
     "email": "contact@coltmandev.dev"
   }
 }
